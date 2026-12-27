@@ -4,14 +4,14 @@
 #
 # Alexander Gabilondo <alexgabi@openmailbox.org>, 2017, 2019
 # Iñaki Larrañaga Murgoitio <dooteo@zundan.com>, 2017.
-# Asier Sarasua Garmendia <asiersarasua@ni.eus>, 2019, 2021, 2022, 2023.
+# Asier Saratsua Garmendia <asiersarasua@ni.eus>, 2019, 2021, 2022, 2023, 2026.
 #
 msgid ""
 msgstr "Project-Id-Version: gnome-flashback master\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-flashback/issues\n"
-"POT-Creation-Date: 2023-01-25 18:52+0000\n"
-"PO-Revision-Date: 2023-04-08 10:00+0100\n"
-"Last-Translator: Asier Sarasua Garmendia <asiersarasua@ni.eus>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-flashback/issues/\n"
+"POT-Creation-Date: 2026-11-01 16:16+0000\n"
+"PO-Revision-Date: 2026-12-27 10:00+0100\n"
+"Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
@@ -19,91 +19,86 @@ msgstr "Project-Id-Version: gnome-flashback master\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: backends/gf-monitor.c:135
-msgid "Built-in display"
-msgstr "Bertako pantaila"
+#: daemons/polkit/flashback-polkit-dialog.ui:8
+msgid "Authenticate"
+msgstr "Autentifikatu"
 
-#: backends/gf-monitor.c:169
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:433
-msgid "Unknown"
-msgstr "Ezezaguna"
+#: daemons/polkit/flashback-polkit-dialog.ui:53
+msgid "<big><b>Title</b></big>"
+msgstr "<big><b>Titulua</b></big>"
 
-#: backends/gf-monitor.c:171
-msgid "Unknown Display"
-msgstr "Pantaila ezezaguna"
+#: daemons/polkit/flashback-polkit-dialog.ui:68
+msgid ""
+"An application is attempting to perform an action that requires privileges. "
+"Authentication is required to perform this action."
+msgstr "Aplikazio bat baimena behar duen ekintza bat lantzen saiatzen ari da. Ekintza hori gauzatzeko, autentifikatu egin behar da."
 
-#: backends/gf-monitor.c:180
-#, c-format
-msgctxt ""
-"This is a monitor vendor name, followed by a size in inches, like 'Dell 15\"'"
-msgid "%s %s"
-msgstr "%s %s"
+#: daemons/polkit/flashback-polkit-dialog.ui:99
+msgid "_Password:"
+msgstr "_Pasahitza:"
 
-#: backends/gf-monitor.c:194
-#, c-format
-msgctxt ""
-"This is a monitor vendor name followed by product/model name where size in "
-"inches could not be calculated, e.g. Dell U2414H"
-msgid "%s %s"
-msgstr "%s %s"
+#: daemons/polkit/flashback-polkit-dialog.ui:192
+msgid "<small><b>_Details</b></small>"
+msgstr "<small><b>_Xehetasunak</b></small>"
 
-#. Translators: this is a filename used for screencast
-#. * recording, where "%d" and "%t" date and time, e.g.
-#. * "Screencast from 07-17-2013 10:00:46 PM.webm"
-#: daemons/media-keys/gsd-media-keys-manager.c:551
-#, no-c-format
-msgid "Screencast from %d %t.webm"
-msgstr "Pantailaren bideoa %d %t.webm"
+#: daemons/polkit/flashback-polkit-dialog.ui:213
+msgid "_Cancel"
+msgstr "_Utzi"
 
-#. translators: this is the name of the file that gets made up
-#. * with the screenshot
-#: daemons/media-keys/gsd-screenshot-utils.c:240
-#, c-format
-msgid "Screenshot from %s"
-msgstr "Pantaila-argazkia %s"
+#: daemons/polkit/flashback-polkit-dialog.ui:228
+msgid "_Authenticate"
+msgstr "_Autentifikatu"
 
-#: data/applications/gnome-flashback.desktop.in.in:4
+#: data/applications/gnome-flashback.desktop.in:3
 msgid "GNOME Flashback"
 msgstr "GNOME Flashback"
 
-#: data/autostart/gnome-flashback-clipboard.desktop.in.in:4
-msgid "Clipboard (GNOME Flashback)"
-msgstr "Arbela (GNOME Flashback)"
+#: data/autostart/gnome-flashback-geoclue-demo-agent.desktop.in.in:2
+msgid "Geoclue Demo agent (GNOME Flashback)"
+msgstr "Geoclue Demo agentea (GNOME Flashback)"
 
-#: data/autostart/gnome-flashback-idle-monitor.desktop.in.in:4
-msgid "Idle Monitor (GNOME Flashback)"
-msgstr "Monitore inaktiboa(GNOME Flashback)"
+#: data/autostart/gnome-flashback-geoclue-demo-agent.desktop.in.in:3
+msgid "Demo geoclue agent"
+msgstr "Demo geoclue agentea"
 
-#: data/autostart/gnome-flashback-media-keys.desktop.in.in:4
-msgid "MediaKeys (GNOME Flashback)"
-msgstr "Multimedia-teklak (GNOME Flashback)"
+#: data/autostart/gnome-flashback-geoclue-demo-agent.desktop.in.in:4
+msgid "geolocation;"
+msgstr "geokokapena;"
 
-#: data/autostart/gnome-flashback-nm-applet.desktop.in:3
+#: data/autostart/gnome-flashback-nm-applet.desktop.in:2
 msgid "Network (GNOME Flashback)"
 msgstr "Sarea (GNOME Flashback)"
 
-#: data/autostart/gnome-flashback-nm-applet.desktop.in:4
+#: data/autostart/gnome-flashback-nm-applet.desktop.in:3
 msgid "Manage your network connections"
 msgstr "Kudeatu sareko konexioak"
 
-#: data/directories/X-GNOME-Flashback-Settings.directory.desktop.in:4
+#: data/directories/X-GNOME-Flashback-Science.directory.desktop.in:3
+msgid "Science"
+msgstr "Zientzia"
+
+#: data/directories/X-GNOME-Flashback-Science.directory.desktop.in:4
+msgid "Scientific applications"
+msgstr "Aplikazio zientifikoak"
+
+#: data/directories/X-GNOME-Flashback-Settings.directory.desktop.in:3
 msgid "Preferences"
 msgstr "Hobespenak"
 
-#: data/directories/X-GNOME-Flashback-Settings.directory.desktop.in:5
+#: data/directories/X-GNOME-Flashback-Settings.directory.desktop.in:4
 msgid "Personal preferences"
 msgstr "Hobespen pertsonalak"
 
-#: data/directories/X-GNOME-Flashback-Settings-System.directory.desktop.in:4
+#: data/directories/X-GNOME-Flashback-Settings-System.directory.desktop.in:3
 msgid "Administration"
 msgstr "Administrazioa"
 
-#: data/directories/X-GNOME-Flashback-Settings-System.directory.desktop.in:5
+#: data/directories/X-GNOME-Flashback-Settings-System.directory.desktop.in:4
 msgid "Change system-wide settings (affects all users)"
 msgstr "Aldatu sistema osoaren ezarpenak (erabiltzaile guztiei eragiten die)"
 
 #: data/keybindings/50-gnome-flashback-screenshots.xml:6
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:84
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:67
 msgid "Screenshots"
 msgstr "Pantaila-argazkiak"
 
@@ -163,111 +158,87 @@ msgid ""
 msgstr "Gaitzen bada, GNOME Flashback aplikazioa erabiliko da euskarri aldagarriak automatikoki muntatzeko."
 
 #: data/schemas/org.gnome.gnome-flashback.gschema.xml:22
-msgid "Clipboard"
-msgstr "Arbela"
-
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:27
-#: gnome-flashback/libdesktop/gf-desktop-window.c:824
 msgid "Desktop"
 msgstr "Mahaigaina"
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:32
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:27
 msgid "End session dialog"
 msgstr "Saioa amaitzeko elkarrizketa-koadroa"
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:33
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:28
 msgid ""
 "If set to true, then GNOME Flashback application will be used to show the "
 "end session dialog."
 msgstr "Gaitzen baduzu, GNOME Flashback aplikazioa erabiliko da aurkezteko saioa amaitzeko elkarrizketa-koadroa erakusteko."
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:38
-msgid "Idle monitor"
-msgstr "Pantaila inaktiboa"
-
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:39
-msgid ""
-"If set to true, then GNOME Flashback application will be used for user "
-"activity monitoring."
-msgstr "Gaitzen baduzu, GNOME Flashback aplikazioa erabiliko da erabiltzailearen aktibitatea monitorizatzeko."
-
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:44
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:33
 msgid "Input settings"
 msgstr "Sarreraren ezarpenak"
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:49
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:38
 msgid "Keyboard layouts and input methods"
 msgstr "Teklatuak eta testu-sarrerako metodoak"
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:50
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:39
 msgid ""
 "If set to true, then GNOME Flashback application will be used to manage "
 "keyboard layouts and input methods."
 msgstr "True (egia) bada, GNOME Flashback aplikazioa erabiliko da laster-teklen diseinuak eta sarrerako metodoak kudeatzeko."
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:55
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:44
 msgid "Notification daemon"
 msgstr "Jakinarazpenen daemona"
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:56
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:45
 msgid ""
 "If set to true, then GNOME Flashback application will be used to manage "
 "notifications."
 msgstr "Gaitzen baduzu GNOME Flashback aplikazioa erabiliko da kudeatzeko jakinarazpenak."
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:61
-msgid "Authentication agent for polkit"
-msgstr "Polkit-entzako autentifikazio-agentea"
-
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:62
-msgid ""
-"This is the same authentication agent that was provided by PolicyKit-gnome."
-msgstr "PolicyKit-gnomek hornitzen duen autentifikazio-agente berbera da"
-
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:67
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:50
 msgid "Root background"
 msgstr "Erroaren atzeko planoa"
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:72
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:55
 msgid "Screencasts"
 msgstr "Pantaila-kaptura"
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:73
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:56
 msgid ""
 "If set to true, then GNOME Flashback application will be used to record the "
 "screen."
 msgstr "Gaitzen baduzu, GNOME Flashback aplikazioa erabiliko da pantaila grabatzeko."
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:78
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:61
 msgid "Screensaver"
 msgstr "Pantaila-babeslea"
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:79
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:62
 msgid ""
 "If set to true, then GNOME Flashback application will be used as a "
 "screensaver."
 msgstr "Gaitzen baduzu, GNOME Flashback aplikazioa erabiliko da pantaila babesteko."
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:85
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:68
 msgid ""
 "If set to true, then GNOME Flashback application will be used to take "
 "screenshots."
 msgstr "True (egia) gisa ezartzean, GNOME Flashback aplikazioa erabiliko da pantaila-argazkiak egiteko."
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:90
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:73
 msgid "Shell"
 msgstr "Shell"
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:91
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:74
 msgid ""
 "If set to true, then GNOME Flashback application will be used as a shell."
 msgstr "Gaitzen baduzu, GNOME Flashback aplikazioa erabiliko da shell moduan."
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:96
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:79
 msgid "Status Notifier Watcher"
 msgstr "Egoeraren Jakinarazpenen begiralea"
 
-#: data/schemas/org.gnome.gnome-flashback.gschema.xml:97
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:80
 msgid ""
 "If set to true, then GNOME Flashback application will be used as Status "
 "Notifier Watcher."
@@ -309,7 +280,6 @@ msgid "The size of desktop icons."
 msgstr "Mahaigaineko ikonoen tamaina."
 
 #: data/schemas/org.gnome.gnome-flashback.desktop.icons.gschema.xml:11
-#: gnome-flashback/libdesktop/gf-icon-view.c:1332
 msgid "Placement"
 msgstr "Kokapena"
 
@@ -320,7 +290,6 @@ msgid ""
 msgstr "Hauetako bat izan daiteke: \"auto-arrange-icons\", \"align-icons-to-grid\" edo \"free\". Ikonoak mahaigainean nola kokatzen diren kontrolatzen du."
 
 #: data/schemas/org.gnome.gnome-flashback.desktop.icons.gschema.xml:17
-#: gnome-flashback/libdesktop/gf-icon-view.c:1338
 msgid "Sort by"
 msgstr "Ordenatu honen arabera:"
 
@@ -419,14 +388,70 @@ msgid "Binding to record a short video of the screen"
 msgstr "Pantailaren bideo laburra grabatzeko lotura"
 
 #: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:47
+msgid "Screen brightness up"
+msgstr "Pantailaren distira gehiago"
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:48
+msgid "Binding to increase the screen brightness."
+msgstr "Pantailaren distira igotzeko lotura."
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:53
+msgid "Screen brightness up on current monitor"
+msgstr "Pantailaren distira gehiago uneko monitorean"
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:54
+msgid "Binding to increase the brightness of the monitor under the pointer."
+msgstr "Erakuslearen azpiko monitorearen distira igotzeko lotura."
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:59
+msgid "Screen brightness down"
+msgstr "Pantailaren distira gutxiago"
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:60
+msgid "Binding to decrease the screen brightness."
+msgstr "Pantailaren distira jaisteko lotura."
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:65
+msgid "Screen brightness down on current monitor"
+msgstr "Pantailaren distira gutxiago uneko monitorean"
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:66
+msgid "Binding to decrease the brightness of the monitor under the pointer."
+msgstr "Erakuslearen azpiko monitorearen distira jaisteko lotura."
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:71
+msgid "Screen brightness cycle"
+msgstr "Pantailaren distiraren zikloa"
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:72
+msgid "Binding to cycle the screen brightness."
+msgstr "Pantailaren distira ziklikoki aldatzeko lotura."
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:77
+msgid "Screen brightness cycle on current monitor"
+msgstr "Pantailaren distiraren zikloa uneko monitorean"
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:78
+msgid "Binding to cycle the brightness of the monitor under the pointer."
+msgstr "Erakuslearen azpiko monitorearen distira ziklikoki aldatzeko lotura."
+
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:83
 msgid "Maximum length of screen recordings"
 msgstr "Pantaila-grabazioen gehieneko luzera"
 
-#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:48
+#: data/schemas/org.gnome.gnome-flashback.keybindings.gschema.xml:84
 msgid ""
 "The maximum length of single screen cast recordings in seconds or 0 for "
 "unlimited"
 msgstr "Pantaila baten grabazioaren gehieneko luzera (segundotan, 0 balioarekin mugagabea izango da)."
+
+#: data/schemas/org.gnome.gnome-flashback.notifications.gschema.xml:12
+msgid "Location of the notifications"
+msgstr "Jakinarazpenen kokalekua"
+
+#: data/schemas/org.gnome.gnome-flashback.notifications.gschema.xml:13
+msgid "The corner of the screen where notifications will be shown."
+msgstr "Jakinarazpenak pantailako zein izkinatan erakutsiko diren."
 
 #: data/schemas/org.gnome.gnome-flashback.system-indicators.input-sources.gschema.xml:5
 msgid "Use IBus icon if available"
@@ -464,19 +489,19 @@ msgstr "_Mantendu aldaketak"
 msgid "Confirm Changes"
 msgstr "Egiaztatu aldaketak"
 
-#: data/xsessions/gnome-flashback-compiz.desktop.in.in:3
+#: data/xsessions/gnome-flashback-compiz.desktop.in.in:2
 msgid "GNOME Flashback (Compiz)"
 msgstr "GNOME Flashback (Compiz)"
 
-#: data/xsessions/gnome-flashback-compiz.desktop.in.in:4
+#: data/xsessions/gnome-flashback-compiz.desktop.in.in:3
 msgid "This session logs you into GNOME Flashback with Compiz"
 msgstr "Honek Compiz-ekin hasten du saioa GNOME Flashback-en"
 
-#: data/xsessions/gnome-flashback-metacity.desktop.in.in:3
+#: data/xsessions/gnome-flashback-metacity.desktop.in.in:2
 msgid "GNOME Flashback (Metacity)"
 msgstr "GNOME Flashback (Metacity)"
 
-#: data/xsessions/gnome-flashback-metacity.desktop.in.in:4
+#: data/xsessions/gnome-flashback-metacity.desktop.in.in:3
 msgid "This session logs you into GNOME Flashback with Metacity"
 msgstr "Honek Metacity-rekin hasten du saioa GNOME Flashback-en"
 
@@ -487,386 +512,12 @@ msgid_plural "Settings changes will revert in %d seconds!"
 msgstr[0] "Ezarpenen aldaketa %d segundotan leheneratuko da"
 msgstr[1] "Ezarpenen aldaketak %d segundotan leheneratuko dira"
 
-#: gnome-flashback/gf-main.c:43
-msgid "Replace a currently running application"
-msgstr "Aldatu uneko aplikazioa"
-
-#: gnome-flashback/gf-main.c:49
-msgid "Print version and exit"
-msgstr "Erakutsi bertsioa eta irten"
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:295
-msgid "Slow Keys Turned On"
-msgstr "Tekla motelak aktibatuta"
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:296
-msgid "Slow Keys Turned Off"
-msgstr "Tekla motelak desaktibatuta"
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:298
-msgid ""
-"You just held down the Shift key for 8 seconds. This is the shortcut for the "
-"Slow Keys feature, which affects the way your keyboard works."
-msgstr "Shift teklari 8 segundo baino denbora gehiago eutsi diozu sakatuta. Hori tekla motelen eginbidea aktibatzeko lasterbidea da, eta zure teklatuaren funtzionamendua aldatzen du."
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:303
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:390
-#: system-indicators/si-bluetooth.c:116
-msgid "Turn Off"
-msgstr "Itzali"
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:303
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:390
-#: system-indicators/si-bluetooth.c:130
-msgid "Turn On"
-msgstr "Piztu"
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:305
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:392
-msgid "Leave On"
-msgstr "Utzi piztuta"
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:305
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:392
-msgid "Leave Off"
-msgstr "Utzi itzalita"
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:313
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:400
-msgid "Universal Access"
-msgstr "Sarbide unibertsala"
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:379
-msgid "Sticky Keys Turned On"
-msgstr "Tekla itsaskorrak aktibatuta"
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:380
-msgid "Sticky Keys Turned Off"
-msgstr "Tekla itsaskorrak desaktibatuta"
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:383
-msgid ""
-"You just pressed the Shift key 5 times in a row.  This is the shortcut for "
-"the Sticky Keys feature, which affects the way your keyboard works."
-msgstr "Maiuskulen tekla 5 aldiz jarraian sakatu duzu. Tekla itsaskorren funtzioaren lasterbidea da; teklatua erabiltzeko moduari eragingo dio."
-
-#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:385
-msgid ""
-"You just pressed two keys at once, or pressed the Shift key 5 times in a "
-"row. This turns off the Sticky Keys feature, which affects the way your "
-"keyboard works."
-msgstr "Bi tekla aldi berean sakatu dituzu, edo Shift teklari 5 aldiz jarraian sakatu diozu. Hori tekla itsaskorren eginbidea desaktibatzeko lasterbidea da, eta zure teklatuaren funtzionamendua aldatzen du."
-
-#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:109
-msgid "Headphones"
-msgstr "Aurikularrak"
-
-#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:112
-msgid "Headset"
-msgstr "Aurikular+mikrofonoa"
-
-#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:115
-msgid "Microphone"
-msgstr "Mikrofonoa"
-
-#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:178
-#, c-format
-msgid "Failed to start Sound Preferences: %s"
-msgstr "Huts egin du soinu-ezarpenak hasieratzeak: %s"
-
-#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:248
-msgid "What kind of device did you plug in?"
-msgstr "Zer gailu mota konektatu duzu?"
-
-#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:262
-#: system-indicators/si-bluetooth.c:307 system-indicators/si-volume.c:446
-msgid "Sound Settings"
-msgstr "Soinu-ezarpenak"
-
-#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:269
-#: gnome-flashback/libdesktop/gf-create-folder-dialog.c:104
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.ui:111
-msgid "Cancel"
-msgstr "Utzi"
-
-#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:285
-msgid "Unknown Audio Device"
-msgstr "Audio gailu ezezaguna"
-
-#: gnome-flashback/libautomount-manager/gsd-automount-manager.c:175
-#, c-format
-msgid "Unable to mount %s"
-msgstr "Ezin da %s muntatu"
-
-#: gnome-flashback/libautomount-manager/gsd-automount-manager.c:288
-#, c-format
-msgid "Unable to open a folder for %s"
-msgstr "Ezin da karpeta ireki %s-rentzat"
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:339
-msgid "Ask what to do"
-msgstr "Galdetu zer egin"
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:345
-msgid "Do Nothing"
-msgstr "Ez egin ezer"
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:351
-msgid "Open Folder"
-msgstr "Ireki karpeta"
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:498
-#, c-format
-msgid "Unable to eject %p"
-msgstr "Ezin da egotzi %p"
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:500
-#, c-format
-msgid "Unable to unmount %p"
-msgstr "Ezin da desmuntatu %p"
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:709
-msgid "You have just inserted an Audio CD."
-msgstr "Audio CD bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:711
-msgid "You have just inserted an Audio DVD."
-msgstr "Audio DVD bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:713
-msgid "You have just inserted a Video DVD."
-msgstr "Bideo DVDa sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:715
-msgid "You have just inserted a Video CD."
-msgstr "Bideo CDa sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:717
-msgid "You have just inserted a Super Video CD."
-msgstr "Super Video CD bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:719
-msgid "You have just inserted a blank CD."
-msgstr "CD huts bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:721
-msgid "You have just inserted a blank DVD."
-msgstr "DVD huts bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:723
-msgid "You have just inserted a blank Blu-Ray disc."
-msgstr "Blu-Ray disko huts bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:725
-msgid "You have just inserted a blank HD DVD."
-msgstr "HD DVD disko huts bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:727
-msgid "You have just inserted a Photo CD."
-msgstr "Photo CD bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:729
-msgid "You have just inserted a Picture CD."
-msgstr "Irudien CD bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:731
-msgid "You have just inserted a medium with digital photos."
-msgstr "Argazki digitalak dituen gailu bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:733
-msgid "You have just inserted a digital audio player."
-msgstr "Audio erreproduzigailu digital bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:735
-msgid ""
-"You have just inserted a medium with software intended to be automatically "
-"started."
-msgstr "Automatikoki abiarazteko softwarea duen gailu bat sartu duzu."
-
-#. fallback to generic greeting
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:738
-msgid "You have just inserted a medium."
-msgstr "Gailu bat sartu duzu."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:740
-msgid "Choose what application to launch."
-msgstr "Aukeratu zein aplikazio abiarazi."
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:749
-#, c-format
-msgid ""
-"Select how to open \"%s\" and whether to perform this action in the future "
-"for other media of type \"%s\"."
-msgstr "Hautatu nola ireki \"%s\" eta etorkizunean ekintza hori exekutatuko den %s\" motako beste gailuekin"
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:776
-msgid "_Always perform this action"
-msgstr "_Exekutatu beti ekintza hau"
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:785
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:213
-msgid "_Cancel"
-msgstr "_Utzi"
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:786
-msgid "_OK"
-msgstr "_Ados"
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:792
-msgid "_Eject"
-msgstr "E_gotzi"
-
-#: gnome-flashback/libautomount-manager/gsd-autorun.c:797
-msgid "_Unmount"
-msgstr "_Desmuntatu"
-
-#: gnome-flashback/libdesktop/gf-create-folder-dialog.c:102
-#: gnome-flashback/libdesktop/gf-icon-view.c:1320
-msgid "New Folder"
-msgstr "Karpeta berria"
-
-#: gnome-flashback/libdesktop/gf-create-folder-dialog.c:112
-msgid "Create"
-msgstr "Sorrera"
-
-#: gnome-flashback/libdesktop/gf-create-folder-dialog.c:140
-#: gnome-flashback/libdesktop/gf-rename-popover.c:117
-msgid "Folder name"
-msgstr "Karpeta-izena"
-
-#: gnome-flashback/libdesktop/gf-home-icon.c:45
-msgid "Home"
-msgstr "Karpeta nagusia"
-
-#: gnome-flashback/libdesktop/gf-icon.c:508
-msgid "Open"
-msgstr "Ireki"
-
-#: gnome-flashback/libdesktop/gf-icon.c:544
-msgid "Move to Trash"
-msgstr "Bota zakarrontzira"
-
-#: gnome-flashback/libdesktop/gf-icon.c:564
-msgid "Rename..."
-msgstr "Aldatu izena…"
-
-#: gnome-flashback/libdesktop/gf-icon.c:587
-msgid "Empty Trash"
-msgstr "Hustu zakarrontzia"
-
-#: gnome-flashback/libdesktop/gf-icon.c:601
-msgid "Properties"
-msgstr "Propietateak"
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:1096
-msgid "Auto arrange icons"
-msgstr "Antolatu ikonoak automatikoki"
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:1100
-msgid "Align icons to grid"
-msgstr "Lerrokatu ikonoak saretarekin"
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:1104
-msgctxt "Free placement of icons"
-msgid "Free"
-msgstr "Librea"
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:1224
-msgid "Name"
-msgstr "Izena"
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:1228
-msgid "Date modified"
-msgstr "Aldatze-data"
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:1232
-msgid "Size"
-msgstr "Tamaina"
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:1348
-msgid "Change Background"
-msgstr "Aldatu atzeko planoa"
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:1356
-msgid "Display Settings"
-msgstr "Pantailaren ezarpenak"
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:1368
-msgid "Open Terminal"
-msgstr "Ireki terminala"
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:3215
-msgid "Folder names cannot contain “/”."
-msgstr "Karpeta-izenak ezin du '/' karaktererik eduki."
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:3217
-msgid "File names cannot contain “/”."
-msgstr "Fitxategi-izenek ezin dute '/' karaktererik eduki."
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:3224
-msgid "A folder cannot be called “.”."
-msgstr "Karpeta ezin da '.' gisa deitu."
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:3226
-msgid "A file cannot be called “.”."
-msgstr "Fitxategia ezin da '.' gisa deitu."
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:3233
-msgid "A folder cannot be called “..”."
-msgstr "Karpeta ezin da '..' gisa deitu."
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:3235
-msgid "A file cannot be called “..”."
-msgstr "Fitxategia ezin da '..' gisa deitu."
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:3251
-msgid "A folder with that name already exists."
-msgstr "Direktorio hori badago lehendik ere."
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:3253
-msgid "A file with that name already exists."
-msgstr "Izen hori duen fitxategia badago lehendik ere."
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:3264
-msgid "Folders with “.” at the beginning of their name are hidden."
-msgstr "Izenaren hasieran \".\" duten karpetak ezkutuan daude."
-
-#: gnome-flashback/libdesktop/gf-icon-view.c:3266
-msgid "Files with “.” at the beginning of their name are hidden."
-msgstr "Files with \".” at the beginning of their name are hidden."
-
-#: gnome-flashback/libdesktop/gf-rename-popover.c:117
-msgid "File name"
-msgstr "Fitxategi-izena"
-
-#: gnome-flashback/libdesktop/gf-rename-popover.c:254
-msgid "Rename"
-msgstr "Aldatu izena"
-
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:514
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:750
-msgid "Log Out"
-msgstr "Amaitu saioa"
-
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:518
-msgid "Click Log Out to quit these applications and log out of the system."
-msgstr "Egin klik \"Amaitu saioa\" aukeran aplikazioak ixteko eta sistemaren saioa amaitzeko."
-
 #: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:526
 #, c-format
 msgid "%s will be logged out automatically in %d second."
 msgid_plural "%s will be logged out automatically in %d seconds."
 msgstr[0] "%s erabiltzailearen saioa automatikoki %d segundotan amaituko da."
 msgstr[1] "%s erabiltzailearen saioa automatikoki %d segundotan amaituko da."
-
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:537
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:754
-msgid "Power Off"
-msgstr "Itzali"
-
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:540
-msgid "Click Power Off to quit these applications and power off the system."
-msgstr "Egin klik \"Itzali\" aukeran aplikazioak ixteko eta sistema itzaltzeko."
 
 #: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:542
 #, c-format
@@ -875,26 +526,12 @@ msgid_plural "The system will power off automatically in %d seconds."
 msgstr[0] "Sistema automatikoki segundo %dean itzaliko da."
 msgstr[1] "Sistema automatikoki %d segundotan itzaliko da."
 
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:549
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:758
-msgid "Restart"
-msgstr "Berrabiarazi"
-
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:552
-msgid "Click Restart to quit these applications and restart the system."
-msgstr "Egin klik \"Berrabiarazi\" aukeran aplikazioak ixteko eta sistema berrabiarazteko."
-
 #: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:554
 #, c-format
 msgid "The system will restart automatically in %d second."
 msgid_plural "The system will restart automatically in %d seconds."
 msgstr[0] "Sistema automatikoki segundo %dean berrabiaraziko da."
 msgstr[1] "Sistema automatikoki %d segundotan berrabiaraziko da."
-
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:561
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:762
-msgid "Hibernate"
-msgstr "Hibernatu"
 
 #: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:562
 #, c-format
@@ -903,22 +540,12 @@ msgid_plural "The system will hibernate automatically in %d seconds."
 msgstr[0] "Sistema automatikoki hibernatuko da segundo %dean."
 msgstr[1] "Sistema automatikoki hibernatuko da %d segundotan."
 
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:569
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:766
-msgid "Suspend"
-msgstr "Eseki"
-
 #: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:570
 #, c-format
 msgid "The system will suspend automatically in %d second."
 msgid_plural "The system will suspend automatically in %d seconds."
 msgstr[0] "Sistema automatikoki esekiko da segundo %dean."
 msgstr[1] "Sistema automatikoki esekiko da %d segundotan."
-
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:577
-#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:770
-msgid "Hybrid Sleep"
-msgstr "Lo hibridoa"
 
 #: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:578
 #, c-format
@@ -937,169 +564,17 @@ msgid ""
 "of data."
 msgstr "Aplikazio horiek amaitzeko zain. Eteteak datuen galera eragin lezake."
 
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.ui:111
+msgid "Cancel"
+msgstr "Utzi"
+
 #: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.ui:125
 msgid "Lock Screen"
 msgstr "Blokeatu pantaila"
 
-#: gnome-flashback/libnotifications/gf-bubble.c:549
-#: gnome-flashback/libnotifications/gf-bubble.c:553
-#: gnome-flashback/libnotifications/nd-notification-box.c:320
-#: gnome-flashback/libnotifications/nd-notification-box.c:322
-msgid "Closes the notification."
-msgstr "Jakinarazpenak ixten ditu."
-
-#: gnome-flashback/libnotifications/gf-bubble.c:573
-#: gnome-flashback/libnotifications/gf-bubble.c:604
-#: gnome-flashback/libnotifications/nd-notification-box.c:338
-msgid "Notification summary text."
-msgstr "Jakinarazpenaren laburpenaren testua."
-
-#: gnome-flashback/libnotifications/gf-bubble.c:623
-msgid "Notification"
-msgstr "Jakinarazpena"
-
-#: gnome-flashback/libnotifications/nd-daemon.c:98
-msgid "Invalid notification identifier"
-msgstr "Jakinarazpen-identifikatzaile baliogabea"
-
-#: gnome-flashback/libnotifications/nd-notification-box.c:358
-msgid "Notification body text."
-msgstr "Jakinarazpenaren testua."
-
-#: gnome-flashback/libnotifications/nd-queue.c:428
-msgid "Clear all notifications"
-msgstr "Garbitu jakinarazpen guztiak"
-
-#: gnome-flashback/libnotifications/nd-queue.c:846
-msgid "Notifications"
-msgstr "Jakinarazpenak"
-
-#: gnome-flashback/libpolkit/flashback-authenticator.c:100
-#, c-format
-msgid "_Password for %s:"
-msgstr "%s(r)en _pasahitza:"
-
-#: gnome-flashback/libpolkit/flashback-authenticator.c:104
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:99
-#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:366
-msgid "_Password:"
-msgstr "_Pasahitza:"
-
-#: gnome-flashback/libpolkit/flashback-authenticator.c:259
-msgid "Your authentication attempt was unsuccessful. Please try again."
-msgstr "Zure autentifikazio saioak huts egin du. Saiatu berriro."
-
-#: gnome-flashback/libpolkit/flashback-listener.c:139
-msgid "Authentication dialog was dismissed by the user"
-msgstr "Erabiltzaileak autentifikatzeko elkarrizketa-koadroa itxi du"
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:202
-msgid ""
-"An application is attempting to perform an action that requires privileges. "
-"Authentication as one of the users below is required to perform this action."
-msgstr "Aplikazio bat baimena behar duen ekintza bat lantzen saiatzen ari da. Ekintza hori gauzatzeko, azpiko erabiltzaileetako bat bezala autentifikatu behar da."
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:212
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:68
-msgid ""
-"An application is attempting to perform an action that requires privileges. "
-"Authentication is required to perform this action."
-msgstr "Aplikazio bat baimena behar duen ekintza bat lantzen saiatzen ari da. Ekintza hori gauzatzeko, autentifikatu egin behar da."
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:217
-msgid ""
-"An application is attempting to perform an action that requires privileges. "
-"Authentication as the super user is required to perform this action."
-msgstr "Aplikazio bat baimena behar duen ekintza bat lantzen saiatzen ari da. Ekintza hori gauzatzeko, supererabiltzaile gisa autentifikatu behar da."
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:386
-msgid "Select user..."
-msgstr "Hautatu erabiltzailea…"
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:425
-#, c-format
-msgid "%s (%s)"
-msgstr "%s (%s)"
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:600
-msgid "Action:"
-msgstr "Ekintza:"
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:603
-#, c-format
-msgid "Click to edit %s"
-msgstr "Egin klik %s editatzeko"
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:611
-msgid "Vendor:"
-msgstr "Hornitzailea:"
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:614
-#, c-format
-msgid "Click to open %s"
-msgstr "Egin klik %s irekitzeko"
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:8
-msgid "Authenticate"
-msgstr "Autentifikatu"
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:53
-msgid "<big><b>Title</b></big>"
-msgstr "<big><b>Titulua</b></big>"
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:192
-msgid "<small><b>_Details</b></small>"
-msgstr "<small><b>_Xehetasunak</b></small>"
-
-#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:228
-msgid "_Authenticate"
-msgstr "_Autentifikatu"
-
-#: gnome-flashback/libscreensaver/gf-auth.c:421
-msgid "Your account was given a time limit that has now passed."
-msgstr "Zure kontuari denbora-muga bat eman zitzaion, orain iraungi dena."
-
-#: gnome-flashback/libscreensaver/gf-auth.c:425
-msgid "Sorry, that didn’t work. Please try again."
-msgstr "Huts egin du. Saiatu berriro."
-
-#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:177
-msgid "Failed to switch to greeter!"
-msgstr "Huts egin du ongietorrira aldatzeak!"
-
-#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:251
-msgid "Time has expired."
-msgstr "Denbora iraungi da."
-
-#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:467
-msgid "Checking…"
-msgstr "Egiaztatzen…"
-
-#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:492
-msgid "S_witch User…"
-msgstr "A_ldatu erabiltzailea…"
-
-#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:501
-msgid "_Unlock"
-msgstr "_Desblokeatu"
-
-#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:712
-msgid "You have the Caps Lock key on."
-msgstr "Maiuskulen blokeoaren tekla aktibatuta dago."
-
-#: gnome-flashback/libscreenshot/gf-screenshot.c:279
-msgid "Screenshot taken"
-msgstr "Hartutako pantaila-argazkia"
-
-#. translators:
-#. * The device has been disabled
-#: gvc/gvc/gvc-mixer-control.c:1900
-msgid "Disabled"
-msgstr "Desgaituta"
-
 #. translators:
 #. * The number of sound outputs on a particular device
-#: gvc/gvc/gvc-mixer-control.c:1907
+#: gvc/gvc/gvc-mixer-control.c:1917
 #, c-format
 msgid "%u Output"
 msgid_plural "%u Outputs"
@@ -1108,40 +583,12 @@ msgstr[1] "%u irteera"
 
 #. translators:
 #. * The number of sound inputs on a particular device
-#: gvc/gvc/gvc-mixer-control.c:1917
+#: gvc/gvc/gvc-mixer-control.c:1927
 #, c-format
 msgid "%u Input"
 msgid_plural "%u Inputs"
 msgstr[0] "Sarrera %u"
 msgstr[1] "%u sarrera"
-
-#: gvc/gvc/gvc-mixer-control.c:2867
-msgid "System Sounds"
-msgstr "Sistemaren soinuak"
-
-#: system-indicators/si-bluetooth.c:122
-msgid "Send Files"
-msgstr "Bidali fitxategiak"
-
-#: system-indicators/si-bluetooth.c:260
-msgid "Disconnect"
-msgstr "Deskonektatu"
-
-#: system-indicators/si-bluetooth.c:273
-msgid "Connect"
-msgstr "Konektatu"
-
-#: system-indicators/si-bluetooth.c:288
-msgid "Keyboard Settings"
-msgstr "Teklatuaren ezarpenak"
-
-#: system-indicators/si-bluetooth.c:296
-msgid "Mouse & Touchpad Settings"
-msgstr "Saguaren eta ukipen-panelaren ezarpenak"
-
-#: system-indicators/si-bluetooth.c:344
-msgid "Bluetooth Settings"
-msgstr "Bluetooth ezarpenak"
 
 #: system-indicators/si-bluetooth.c:438
 #, c-format
@@ -1150,95 +597,541 @@ msgid_plural "%d Connected Devices"
 msgstr[0] "Gailu %d konektatuta"
 msgstr[1] "%d gailu konektatuta"
 
-#: system-indicators/si-bluetooth.c:445
-msgid "Not Connected"
-msgstr "Konektatu gabe"
+#~ msgid "Built-in display"
+#~ msgstr "Bertako pantaila"
 
-#: system-indicators/si-desktop-menu-item.c:80
+#~ msgid "Unknown"
+#~ msgstr "Ezezaguna"
+
+#~ msgid "Unknown Display"
+#~ msgstr "Pantaila ezezaguna"
+
 #, c-format
-msgid "Desktop file “%s” is missing!"
-msgstr "Mahaigaineko “%s” fitxategia falta da!"
+#~ msgctxt ""
+#~ "This is a monitor vendor name, followed by a size in inches, like 'Dell "
+#~ "15\"'"
+#~ msgid "%s %s"
+#~ msgstr "%s %s"
 
-#: system-indicators/si-desktop-menu-item.c:95
 #, c-format
-msgid "Failed to start “%s”: %s"
-msgstr "Huts egin du “%s” abioak: %s"
+#~ msgctxt ""
+#~ "This is a monitor vendor name followed by product/model name where size "
+#~ "in inches could not be calculated, e.g. Dell U2414H"
+#~ msgid "%s %s"
+#~ msgstr "%s %s"
 
-#: system-indicators/si-input-sources.c:859
-msgid "Show Keyboard Layout"
-msgstr "Erakutsi teklatuaren diseinua"
+#, no-c-format
+#~ msgid "Screencast from %d %t.webm"
+#~ msgstr "Pantailaren bideoa %d %t.webm"
 
-#: system-indicators/si-input-sources.c:890
-msgid "Region & Language Settings"
-msgstr "Eskualdearen eta hizkuntzaren ezarpenak"
-
-#: system-indicators/si-module.c:33
-msgid "System Indicators"
-msgstr "Sistema-adierazleak"
-
-#: system-indicators/si-module.c:34
-msgid "This applet contains system indicators"
-msgstr "Miniaplikazio honek sistema-adierazleak ditu"
-
-#: system-indicators/si-power.c:63
-msgid "UPS"
-msgstr "UPS"
-
-#: system-indicators/si-power.c:65
-msgid "Battery"
-msgstr "Bateria"
-
-#: system-indicators/si-power.c:81
-msgid "Fully Charged"
-msgstr "Erabat kargatuta"
-
-#: system-indicators/si-power.c:83
-msgid "Empty"
-msgstr "Hutsa"
-
-#: system-indicators/si-power.c:89
-msgid "Not Charging"
-msgstr "Kargarik ez"
-
-#: system-indicators/si-power.c:91 system-indicators/si-power.c:96
-msgid "Estimating..."
-msgstr "Kalkulatzen…"
-
-#. Translators: this is <hours>:<minutes> Remaining (<percentage>)
-#: system-indicators/si-power.c:105
 #, c-format
-msgid "%.0f:%02.0f Remaining (%.0f%%)"
-msgstr "%.0f:%02.0f geratzen da (%% %.0f)"
+#~ msgid "Screenshot from %s"
+#~ msgstr "Pantaila-argazkia %s"
 
-#. Translators: this is <hours>:<minutes> Until Full (<percentage>)
-#: system-indicators/si-power.c:112
+#~ msgid "Clipboard (GNOME Flashback)"
+#~ msgstr "Arbela (GNOME Flashback)"
+
+#~ msgid "MediaKeys (GNOME Flashback)"
+#~ msgstr "Multimedia-teklak (GNOME Flashback)"
+
+#~ msgid "Clipboard"
+#~ msgstr "Arbela"
+
+#~ msgid "Idle monitor"
+#~ msgstr "Pantaila inaktiboa"
+
+#~ msgid ""
+#~ "If set to true, then GNOME Flashback application will be used for user "
+#~ "activity monitoring."
+#~ msgstr ""
+#~ "Gaitzen baduzu, GNOME Flashback aplikazioa erabiliko da erabiltzailearen "
+#~ "aktibitatea monitorizatzeko."
+
+#~ msgid "Authentication agent for polkit"
+#~ msgstr "Polkit-entzako autentifikazio-agentea"
+
+#~ msgid ""
+#~ "This is the same authentication agent that was provided by PolicyKit-"
+#~ "gnome."
+#~ msgstr "PolicyKit-gnomek hornitzen duen autentifikazio-agente berbera da"
+
+#~ msgid "Replace a currently running application"
+#~ msgstr "Aldatu uneko aplikazioa"
+
+#~ msgid "Print version and exit"
+#~ msgstr "Erakutsi bertsioa eta irten"
+
+#~ msgid "Slow Keys Turned On"
+#~ msgstr "Tekla motelak aktibatuta"
+
+#~ msgid "Slow Keys Turned Off"
+#~ msgstr "Tekla motelak desaktibatuta"
+
+#~ msgid ""
+#~ "You just held down the Shift key for 8 seconds. This is the shortcut for "
+#~ "the Slow Keys feature, which affects the way your keyboard works."
+#~ msgstr ""
+#~ "Shift teklari 8 segundo baino denbora gehiago eutsi diozu sakatuta. Hori "
+#~ "tekla motelen eginbidea aktibatzeko lasterbidea da, eta zure teklatuaren "
+#~ "funtzionamendua aldatzen du."
+
+#~ msgid "Turn Off"
+#~ msgstr "Itzali"
+
+#~ msgid "Turn On"
+#~ msgstr "Piztu"
+
+#~ msgid "Leave On"
+#~ msgstr "Utzi piztuta"
+
+#~ msgid "Leave Off"
+#~ msgstr "Utzi itzalita"
+
+#~ msgid "Universal Access"
+#~ msgstr "Sarbide unibertsala"
+
+#~ msgid "Sticky Keys Turned On"
+#~ msgstr "Tekla itsaskorrak aktibatuta"
+
+#~ msgid "Sticky Keys Turned Off"
+#~ msgstr "Tekla itsaskorrak desaktibatuta"
+
+#~ msgid ""
+#~ "You just pressed the Shift key 5 times in a row.  This is the shortcut "
+#~ "for the Sticky Keys feature, which affects the way your keyboard works."
+#~ msgstr ""
+#~ "Maiuskulen tekla 5 aldiz jarraian sakatu duzu. Tekla itsaskorren "
+#~ "funtzioaren lasterbidea da; teklatua erabiltzeko moduari eragingo dio."
+
+#~ msgid ""
+#~ "You just pressed two keys at once, or pressed the Shift key 5 times in a "
+#~ "row. This turns off the Sticky Keys feature, which affects the way your "
+#~ "keyboard works."
+#~ msgstr ""
+#~ "Bi tekla aldi berean sakatu dituzu, edo Shift teklari 5 aldiz jarraian "
+#~ "sakatu diozu. Hori tekla itsaskorren eginbidea desaktibatzeko lasterbidea "
+#~ "da, eta zure teklatuaren funtzionamendua aldatzen du."
+
+#~ msgid "Headphones"
+#~ msgstr "Aurikularrak"
+
+#~ msgid "Headset"
+#~ msgstr "Aurikular+mikrofonoa"
+
+#~ msgid "Microphone"
+#~ msgstr "Mikrofonoa"
+
 #, c-format
-msgid "%.0f:%02.0f Until Full (%.0f%%)"
-msgstr "%.0f:%02.0f betetzeko (%% %.0f)"
+#~ msgid "Failed to start Sound Preferences: %s"
+#~ msgstr "Huts egin du soinu-ezarpenak hasieratzeak: %s"
 
-#: system-indicators/si-power.c:146
-msgid "Power Settings"
-msgstr "Energiaren ezarpenak"
+#~ msgid "What kind of device did you plug in?"
+#~ msgstr "Zer gailu mota konektatu duzu?"
 
-#: system-indicators/si-volume.c:245
-msgid "Volume changed"
-msgstr "Bolumena aldatuta"
+#~ msgid "Sound Settings"
+#~ msgstr "Soinu-ezarpenak"
 
-#: system-indicators/si-volume.c:266
-msgid "Mute"
-msgstr "Mututu"
+#~ msgid "Unknown Audio Device"
+#~ msgstr "Audio gailu ezezaguna"
 
-#: system-indicators/si-volume.c:523
-msgid "Input"
-msgstr "Sarrera"
+#, c-format
+#~ msgid "Unable to mount %s"
+#~ msgstr "Ezin da %s muntatu"
 
-#: system-indicators/si-volume.c:523
-msgid "Output"
-msgstr "Irteera"
+#, c-format
+#~ msgid "Unable to open a folder for %s"
+#~ msgstr "Ezin da karpeta ireki %s-rentzat"
 
-#: system-indicators/si-volume.c:534
-msgid "Muted"
-msgstr "Mutututa"
+#~ msgid "Ask what to do"
+#~ msgstr "Galdetu zer egin"
+
+#~ msgid "Do Nothing"
+#~ msgstr "Ez egin ezer"
+
+#~ msgid "Open Folder"
+#~ msgstr "Ireki karpeta"
+
+#, c-format
+#~ msgid "Unable to eject %p"
+#~ msgstr "Ezin da egotzi %p"
+
+#, c-format
+#~ msgid "Unable to unmount %p"
+#~ msgstr "Ezin da desmuntatu %p"
+
+#~ msgid "You have just inserted an Audio CD."
+#~ msgstr "Audio CD bat sartu duzu."
+
+#~ msgid "You have just inserted an Audio DVD."
+#~ msgstr "Audio DVD bat sartu duzu."
+
+#~ msgid "You have just inserted a Video DVD."
+#~ msgstr "Bideo DVDa sartu duzu."
+
+#~ msgid "You have just inserted a Video CD."
+#~ msgstr "Bideo CDa sartu duzu."
+
+#~ msgid "You have just inserted a Super Video CD."
+#~ msgstr "Super Video CD bat sartu duzu."
+
+#~ msgid "You have just inserted a blank CD."
+#~ msgstr "CD huts bat sartu duzu."
+
+#~ msgid "You have just inserted a blank DVD."
+#~ msgstr "DVD huts bat sartu duzu."
+
+#~ msgid "You have just inserted a blank Blu-Ray disc."
+#~ msgstr "Blu-Ray disko huts bat sartu duzu."
+
+#~ msgid "You have just inserted a blank HD DVD."
+#~ msgstr "HD DVD disko huts bat sartu duzu."
+
+#~ msgid "You have just inserted a Photo CD."
+#~ msgstr "Photo CD bat sartu duzu."
+
+#~ msgid "You have just inserted a Picture CD."
+#~ msgstr "Irudien CD bat sartu duzu."
+
+#~ msgid "You have just inserted a medium with digital photos."
+#~ msgstr "Argazki digitalak dituen gailu bat sartu duzu."
+
+#~ msgid "You have just inserted a digital audio player."
+#~ msgstr "Audio erreproduzigailu digital bat sartu duzu."
+
+#~ msgid ""
+#~ "You have just inserted a medium with software intended to be "
+#~ "automatically started."
+#~ msgstr "Automatikoki abiarazteko softwarea duen gailu bat sartu duzu."
+
+#~ msgid "You have just inserted a medium."
+#~ msgstr "Gailu bat sartu duzu."
+
+#~ msgid "Choose what application to launch."
+#~ msgstr "Aukeratu zein aplikazio abiarazi."
+
+#, c-format
+#~ msgid ""
+#~ "Select how to open \"%s\" and whether to perform this action in the "
+#~ "future for other media of type \"%s\"."
+#~ msgstr ""
+#~ "Hautatu nola ireki \"%s\" eta etorkizunean ekintza hori exekutatuko den "
+#~ "%s\" motako beste gailuekin"
+
+#~ msgid "_Always perform this action"
+#~ msgstr "_Exekutatu beti ekintza hau"
+
+#~ msgid "_OK"
+#~ msgstr "_Ados"
+
+#~ msgid "_Eject"
+#~ msgstr "E_gotzi"
+
+#~ msgid "_Unmount"
+#~ msgstr "_Desmuntatu"
+
+#~ msgid "New Folder"
+#~ msgstr "Karpeta berria"
+
+#~ msgid "Create"
+#~ msgstr "Sorrera"
+
+#~ msgid "Folder name"
+#~ msgstr "Karpeta-izena"
+
+#~ msgid "Home"
+#~ msgstr "Karpeta nagusia"
+
+#~ msgid "Open"
+#~ msgstr "Ireki"
+
+#~ msgid "Move to Trash"
+#~ msgstr "Bota zakarrontzira"
+
+#~ msgid "Rename..."
+#~ msgstr "Aldatu izena…"
+
+#~ msgid "Empty Trash"
+#~ msgstr "Hustu zakarrontzia"
+
+#~ msgid "Properties"
+#~ msgstr "Propietateak"
+
+#~ msgid "Auto arrange icons"
+#~ msgstr "Antolatu ikonoak automatikoki"
+
+#~ msgid "Align icons to grid"
+#~ msgstr "Lerrokatu ikonoak saretarekin"
+
+#~ msgctxt "Free placement of icons"
+#~ msgid "Free"
+#~ msgstr "Librea"
+
+#~ msgid "Name"
+#~ msgstr "Izena"
+
+#~ msgid "Date modified"
+#~ msgstr "Aldatze-data"
+
+#~ msgid "Size"
+#~ msgstr "Tamaina"
+
+#~ msgid "Change Background"
+#~ msgstr "Aldatu atzeko planoa"
+
+#~ msgid "Display Settings"
+#~ msgstr "Pantailaren ezarpenak"
+
+#~ msgid "Open Terminal"
+#~ msgstr "Ireki terminala"
+
+#~ msgid "Folder names cannot contain “/”."
+#~ msgstr "Karpeta-izenak ezin du '/' karaktererik eduki."
+
+#~ msgid "File names cannot contain “/”."
+#~ msgstr "Fitxategi-izenek ezin dute '/' karaktererik eduki."
+
+#~ msgid "A folder cannot be called “.”."
+#~ msgstr "Karpeta ezin da '.' gisa deitu."
+
+#~ msgid "A file cannot be called “.”."
+#~ msgstr "Fitxategia ezin da '.' gisa deitu."
+
+#~ msgid "A folder cannot be called “..”."
+#~ msgstr "Karpeta ezin da '..' gisa deitu."
+
+#~ msgid "A file cannot be called “..”."
+#~ msgstr "Fitxategia ezin da '..' gisa deitu."
+
+#~ msgid "A folder with that name already exists."
+#~ msgstr "Direktorio hori badago lehendik ere."
+
+#~ msgid "A file with that name already exists."
+#~ msgstr "Izen hori duen fitxategia badago lehendik ere."
+
+#~ msgid "Folders with “.” at the beginning of their name are hidden."
+#~ msgstr "Izenaren hasieran \".\" duten karpetak ezkutuan daude."
+
+#~ msgid "Files with “.” at the beginning of their name are hidden."
+#~ msgstr "Files with \".” at the beginning of their name are hidden."
+
+#~ msgid "File name"
+#~ msgstr "Fitxategi-izena"
+
+#~ msgid "Rename"
+#~ msgstr "Aldatu izena"
+
+#~ msgid "Log Out"
+#~ msgstr "Amaitu saioa"
+
+#~ msgid "Click Log Out to quit these applications and log out of the system."
+#~ msgstr ""
+#~ "Egin klik \"Amaitu saioa\" aukeran aplikazioak ixteko eta sistemaren "
+#~ "saioa amaitzeko."
+
+#~ msgid "Power Off"
+#~ msgstr "Itzali"
+
+#~ msgid "Click Power Off to quit these applications and power off the system."
+#~ msgstr ""
+#~ "Egin klik \"Itzali\" aukeran aplikazioak ixteko eta sistema itzaltzeko."
+
+#~ msgid "Restart"
+#~ msgstr "Berrabiarazi"
+
+#~ msgid "Click Restart to quit these applications and restart the system."
+#~ msgstr ""
+#~ "Egin klik \"Berrabiarazi\" aukeran aplikazioak ixteko eta sistema "
+#~ "berrabiarazteko."
+
+#~ msgid "Hibernate"
+#~ msgstr "Hibernatu"
+
+#~ msgid "Suspend"
+#~ msgstr "Eseki"
+
+#~ msgid "Hybrid Sleep"
+#~ msgstr "Lo hibridoa"
+
+#~ msgid "Notification summary text."
+#~ msgstr "Jakinarazpenaren laburpenaren testua."
+
+#~ msgid "Notification"
+#~ msgstr "Jakinarazpena"
+
+#~ msgid "Invalid notification identifier"
+#~ msgstr "Jakinarazpen-identifikatzaile baliogabea"
+
+#~ msgid "Notification body text."
+#~ msgstr "Jakinarazpenaren testua."
+
+#~ msgid "Clear all notifications"
+#~ msgstr "Garbitu jakinarazpen guztiak"
+
+#, c-format
+#~ msgid "_Password for %s:"
+#~ msgstr "%s(r)en _pasahitza:"
+
+#~ msgid "Your authentication attempt was unsuccessful. Please try again."
+#~ msgstr "Zure autentifikazio saioak huts egin du. Saiatu berriro."
+
+#~ msgid "Authentication dialog was dismissed by the user"
+#~ msgstr "Erabiltzaileak autentifikatzeko elkarrizketa-koadroa itxi du"
+
+#~ msgid ""
+#~ "An application is attempting to perform an action that requires "
+#~ "privileges. Authentication as one of the users below is required to "
+#~ "perform this action."
+#~ msgstr ""
+#~ "Aplikazio bat baimena behar duen ekintza bat lantzen saiatzen ari da. "
+#~ "Ekintza hori gauzatzeko, azpiko erabiltzaileetako bat bezala "
+#~ "autentifikatu behar da."
+
+#~ msgid ""
+#~ "An application is attempting to perform an action that requires "
+#~ "privileges. Authentication as the super user is required to perform this "
+#~ "action."
+#~ msgstr ""
+#~ "Aplikazio bat baimena behar duen ekintza bat lantzen saiatzen ari da. "
+#~ "Ekintza hori gauzatzeko, supererabiltzaile gisa autentifikatu behar da."
+
+#~ msgid "Select user..."
+#~ msgstr "Hautatu erabiltzailea…"
+
+#, c-format
+#~ msgid "%s (%s)"
+#~ msgstr "%s (%s)"
+
+#~ msgid "Action:"
+#~ msgstr "Ekintza:"
+
+#, c-format
+#~ msgid "Click to edit %s"
+#~ msgstr "Egin klik %s editatzeko"
+
+#~ msgid "Vendor:"
+#~ msgstr "Hornitzailea:"
+
+#, c-format
+#~ msgid "Click to open %s"
+#~ msgstr "Egin klik %s irekitzeko"
+
+#~ msgid "Your account was given a time limit that has now passed."
+#~ msgstr "Zure kontuari denbora-muga bat eman zitzaion, orain iraungi dena."
+
+#~ msgid "Sorry, that didn’t work. Please try again."
+#~ msgstr "Huts egin du. Saiatu berriro."
+
+#~ msgid "Failed to switch to greeter!"
+#~ msgstr "Huts egin du ongietorrira aldatzeak!"
+
+#~ msgid "Time has expired."
+#~ msgstr "Denbora iraungi da."
+
+#~ msgid "Checking…"
+#~ msgstr "Egiaztatzen…"
+
+#~ msgid "S_witch User…"
+#~ msgstr "A_ldatu erabiltzailea…"
+
+#~ msgid "_Unlock"
+#~ msgstr "_Desblokeatu"
+
+#~ msgid "You have the Caps Lock key on."
+#~ msgstr "Maiuskulen blokeoaren tekla aktibatuta dago."
+
+#~ msgid "Screenshot taken"
+#~ msgstr "Hartutako pantaila-argazkia"
+
+#~ msgid "Disabled"
+#~ msgstr "Desgaituta"
+
+#~ msgid "System Sounds"
+#~ msgstr "Sistemaren soinuak"
+
+#~ msgid "Send Files"
+#~ msgstr "Bidali fitxategiak"
+
+#~ msgid "Disconnect"
+#~ msgstr "Deskonektatu"
+
+#~ msgid "Connect"
+#~ msgstr "Konektatu"
+
+#~ msgid "Keyboard Settings"
+#~ msgstr "Teklatuaren ezarpenak"
+
+#~ msgid "Mouse & Touchpad Settings"
+#~ msgstr "Saguaren eta ukipen-panelaren ezarpenak"
+
+#~ msgid "Bluetooth Settings"
+#~ msgstr "Bluetooth ezarpenak"
+
+#~ msgid "Not Connected"
+#~ msgstr "Konektatu gabe"
+
+#, c-format
+#~ msgid "Desktop file “%s” is missing!"
+#~ msgstr "Mahaigaineko “%s” fitxategia falta da!"
+
+#, c-format
+#~ msgid "Failed to start “%s”: %s"
+#~ msgstr "Huts egin du “%s” abioak: %s"
+
+#~ msgid "Show Keyboard Layout"
+#~ msgstr "Erakutsi teklatuaren diseinua"
+
+#~ msgid "Region & Language Settings"
+#~ msgstr "Eskualdearen eta hizkuntzaren ezarpenak"
+
+#~ msgid "System Indicators"
+#~ msgstr "Sistema-adierazleak"
+
+#~ msgid "This applet contains system indicators"
+#~ msgstr "Miniaplikazio honek sistema-adierazleak ditu"
+
+#~ msgid "UPS"
+#~ msgstr "UPS"
+
+#~ msgid "Battery"
+#~ msgstr "Bateria"
+
+#~ msgid "Fully Charged"
+#~ msgstr "Erabat kargatuta"
+
+#~ msgid "Empty"
+#~ msgstr "Hutsa"
+
+#~ msgid "Not Charging"
+#~ msgstr "Kargarik ez"
+
+#~ msgid "Estimating..."
+#~ msgstr "Kalkulatzen…"
+
+#, c-format
+#~ msgid "%.0f:%02.0f Remaining (%.0f%%)"
+#~ msgstr "%.0f:%02.0f geratzen da (%% %.0f)"
+
+#, c-format
+#~ msgid "%.0f:%02.0f Until Full (%.0f%%)"
+#~ msgstr "%.0f:%02.0f betetzeko (%% %.0f)"
+
+#~ msgid "Power Settings"
+#~ msgstr "Energiaren ezarpenak"
+
+#~ msgid "Volume changed"
+#~ msgstr "Bolumena aldatuta"
+
+#~ msgid "Mute"
+#~ msgstr "Mututu"
+
+#~ msgid "Input"
+#~ msgstr "Sarrera"
+
+#~ msgid "Output"
+#~ msgstr "Irteera"
+
+#~ msgid "Muted"
+#~ msgstr "Mutututa"
 
 #~ msgid "nm-device-wireless"
 #~ msgstr "nm-device-wireless"
